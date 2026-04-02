@@ -1,0 +1,16 @@
+Archers are not working correctly, they should aim at a specific area, and if they miss, it should plant at that area
+Add 2 more classes, unlock classes as game progresses instead of start with them
+Unlock other mouse abilities as game progresses
+Longer waves, waves start sooner
+Cutscenes
+Make some miniom focos on backline, or specifically do a lot of damage to soldiers if they get to them
+Upgrades should be more expensive and more impactful
+Mouse abilities should be 
+Combo bombs should scale from more local, less damage to enormouse
+Combos should include the number of diffferent combinations of colors
+Start next wave button
+Instead of ??? until have enough money, maybe unlock view at 50%
+Don't go back to ??? after being revealed
+Order incorrect in upgrade spawning
+Add icons to upgrade spawning
+Everything pixellated
